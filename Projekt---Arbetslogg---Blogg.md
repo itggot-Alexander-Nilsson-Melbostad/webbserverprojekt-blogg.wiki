@@ -1,3 +1,17 @@
+## [2019-02-21] Lektionsarbete 
+
+    * Vad har jag gjort idag?
+
+Idag har jag fortsatt koda med register och login samt estetiskt utseende
+
+    * Vad gick bra/dåligt?
+
+det som gick bra var att jag lyckades med hur sidan ska se ut och att register fungerar.
+
+    * Vad ska jag göra nästa gång?
+
+Ska fortsätta koda med login och jobba med posts för användarna
+
 ## [2019-02-07] Lektions och hemarbete
 
     * Vad har jag gjort idag?
