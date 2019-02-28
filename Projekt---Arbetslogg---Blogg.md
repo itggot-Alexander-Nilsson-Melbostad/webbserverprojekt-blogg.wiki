@@ -1,3 +1,18 @@
+## [2019-02-28] Lektionsarbete 
+
+    * Vad har jag gjort idag?
+
+Idag har jag fortsatt med inlogg och registrering samt påbörjat att användare ska kunna skapa posts på bloggen osv
+
+    * Vad gick bra/dåligt?
+
+fick mycket hårdkodning gjord och det som gick dåligt var att jag har stött på ett problem som jag inte kan få hjälp med och själv inte förstår varför det uppstår.
+
+    * Vad ska jag göra nästa gång?
+
+få fixat det lilla felet som uppstått och färdigställa bloggen med resterande features
+
+
 ## [2019-02-21] Lektionsarbete 
 
     * Vad har jag gjort idag?
