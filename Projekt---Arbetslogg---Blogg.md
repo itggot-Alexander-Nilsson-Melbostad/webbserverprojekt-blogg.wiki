@@ -1,3 +1,17 @@
+## [2019-03-14] Lektionsarbete
+
+    * Vad har jag gjort idag?
+
+Idag har jag fixat med post system för att kunna göra inlägg 
+
+    * Vad gick bra/dåligt?
+
+Jag fick det att fungera och jag kunde även börja på användarnas profil för att sedan kunna ändra deras uppgifter
+
+    * Vad ska jag göra nästa gång?
+
+Kunna ändra i databasen med olika kontaktuppgifter så att profilen blir dynamisk samt ändra i kod för att strukturera den tydligt.
+
 ## [2019-02-28] Lektionsarbete 
 
     * Vad har jag gjort idag?
